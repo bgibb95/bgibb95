@@ -1,6 +1,6 @@
 <a href="https://www.brendangibb.co.za"><img src="assets/banner.svg" width="100%" alt="Brendan Gibb"></a>
 
-Hi, I'm Brendan 👋 I'm a software engineer from South Africa 🇿🇦. I'm passionate towards making use of full stack web development and AI to build exceptionally high-quality websites, apps, and software.
+Hi, I'm Brendan 👋 I'm a software engineer from South Africa 🇿🇦
 
 [Website](https://www.brendangibb.co.za) · [Blog](https://www.brendangibb.co.za/blog) · [LinkedIn](https://www.linkedin.com/in/brendan-gibb-79a005b4/)
 
