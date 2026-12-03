@@ -6,27 +6,46 @@
     <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffe29a"/><stop offset="1" stop-color="#ff9a5a"/>
     </linearGradient>
+    <radialGradient id="glow"><stop offset=".35" stop-color="#ffc07a" stop-opacity=".85"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
     <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
     <style>
       text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-      .w1{animation:drift 9s linear infinite}.w2{animation:drift 14s linear infinite reverse}
-      .star{animation:blink 3s ease-in-out infinite}.s2{animation-delay:1s}.s3{animation-delay:2s}
+      .star{animation:twinkle 2.4s ease-in-out infinite}
+      .glow{transform-origin:900px 212px;animation:glow 3.2s ease-in-out infinite}
+      .w1{animation:drift 5.5s linear infinite}
+      .w2{animation:drift 4.2s linear infinite reverse}
+      .w3{animation:drift 3s linear infinite}
+      .b1{animation:bob 3.4s ease-in-out infinite}
+      .b2{animation:bob 2.8s ease-in-out -1s infinite}
+      .b3{animation:bob 2.4s ease-in-out -2s infinite}
+      @keyframes twinkle{50%{opacity:.15}}
+      @keyframes glow{0%,100%{transform:scale(.85);opacity:.6}50%{transform:scale(1.25);opacity:1}}
       @keyframes drift{to{transform:translateX(-200px)}}
-      @keyframes blink{50%{opacity:.2}}
-      @media (prefers-reduced-motion:reduce){.w1,.w2,.star{animation:none}}
+      @keyframes bob{50%{transform:translateY(6px)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
     </style>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1200" height="320" fill="url(#sky)"/>
     <g fill="#fff">
-      <rect class="star" x="90" y="42" width="4" height="4"/><rect class="star s2" x="330" y="30" width="3" height="3"/>
-      <rect class="star s3" x="560" y="54" width="4" height="4"/><rect class="star" x="720" y="28" width="3" height="3"/>
-      <rect class="star s2" x="1090" y="46" width="4" height="4"/><rect class="star s3" x="1010" y="88" width="3" height="3"/>
+      <circle class="star" style="animation-delay:-0s" cx="60" cy="44" r="2"/>
+      <circle class="star" style="animation-delay:-2.1s" cx="170" cy="78" r="1.4"/>
+      <circle class="star" style="animation-delay:-1.2s" cx="300" cy="34" r="2.2"/>
+      <circle class="star" style="animation-delay:-3.1s" cx="430" cy="60" r="1.5"/>
+      <circle class="star" style="animation-delay:-0.6s" cx="545" cy="30" r="1.9"/>
+      <circle class="star" style="animation-delay:-2.5s" cx="640" cy="86" r="1.5"/>
+      <circle class="star" style="animation-delay:-1.7s" cx="735" cy="38" r="2.2"/>
+      <circle class="star" style="animation-delay:-0.3s" cx="850" cy="66" r="1.4"/>
+      <circle class="star" style="animation-delay:-2.8s" cx="985" cy="36" r="1.9"/>
+      <circle class="star" style="animation-delay:-1s" cx="1075" cy="92" r="1.6"/>
+      <circle class="star" style="animation-delay:-3.5s" cx="1145" cy="42" r="2.1"/>
     </g>
+    <circle class="glow" cx="900" cy="212" r="150" fill="url(#glow)"/>
     <circle cx="900" cy="212" r="74" fill="url(#sun)"/>
-    <path d="M660 250 L740 196 L762 206 L820 152 L868 206 L930 176 L1030 224 L1110 182 L1200 226 V260 H660Z" fill="#33224f"/>
-    <path class="w2" d="M-200 250 q50 -14 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V320 H-200Z" fill="#1f5f7a"/>
-    <path class="w1" d="M0 274 q50 -14 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V320 H0Z" fill="#123f5a"/>
+    <path d="M660 270 L740 196 L762 206 L820 152 L868 206 L930 176 L1030 224 L1110 182 L1200 226 V290 H660Z" fill="#33224f"/>
+    <g class="b1"><path class="w1" d="M-400 246 q50 -16 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V350 H-400Z" fill="#2a6f88"/></g>
+    <g class="b2"><path class="w2" d="M-400 272 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V350 H-400Z" fill="#1f5f7a"/></g>
+    <g class="b3"><path class="w3" d="M-400 296 q50 -16 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V350 H-400Z" fill="#123f5a"/></g>
     <text x="64" y="156" font-size="72" font-weight="700" fill="#fff">Brendan Gibb</text>
   </g>
 </svg>
