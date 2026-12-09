@@ -2,7 +2,7 @@
 
 Hi, I'm Brendan 👋 I'm a software engineer from South Africa 🇿🇦
 
-[Website](https://www.brendangibb.co.za) · [Blog](https://www.brendangibb.co.za/blog) · [LinkedIn](https://www.linkedin.com/in/brendan-gibb-79a005b4/)
+<h3><a href="https://www.brendangibb.co.za">Website</a> · <a href="https://www.brendangibb.co.za/blog">Blog</a> · <a href="https://www.linkedin.com/in/brendan-gibb-79a005b4/">LinkedIn</a></h3>
 
 ## 🎮 Play something
 
@@ -39,6 +39,25 @@ These run in your browser, with nothing to install.
   </tr>
 </table>
 
+## 🔍 Explore something
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mcl40-studio.vercel.app"><img src="assets/mcl40-studio.jpg" alt="MCL40 Studio: a 3D model of the 2026 McLaren F1 car"></a>
+      <h3>🏎️ <a href="https://mcl40-studio.vercel.app">MCL40 Studio</a></h3>
+      The 2026 McLaren F1 car in 3D, built entirely from code. Spin it around and zoom in on the details. There's a small drive mode too.<br>
+      <sub>TypeScript · Three.js · Blender</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://web-gl-music-experiment.netlify.app"><img src="assets/webgl-music-experiment.png" alt="WebGL Music Experiment: the start screen"></a>
+      <h3>🎧 <a href="https://web-gl-music-experiment.netlify.app">WebGL Music Experiment</a></h3>
+      3D shapes that move in time with a song. Best with headphones.<br>
+      <sub>JavaScript · Three.js</sub>
+    </td>
+  </tr>
+</table>
+
 ## 📱 Use something
 
 - 🏠 [House Affordability Calculator](https://home-loan-calculator-six.vercel.app): works out what home you can afford in South Africa, and the monthly repayments.
@@ -46,12 +65,7 @@ These run in your browser, with nothing to install.
 - 🤖 [gibb-ai-skills](https://github.com/bgibb95/gibb-ai-skills): reusable skills for AI coding agents.
 - 💸 [gibb-claude-mods](https://github.com/bgibb95/gibb-claude-mods): mods for Claude Code, including a live session cost.
 
-⭐ Like something here? A star on [any of my repos](https://github.com/bgibb95?tab=repositories) is always appreciated.
-
-## ✍️ Read something
-
-- [AI tips and tricks](https://www.brendangibb.co.za/post/ai-tips)
-- [WebGL music experiment](https://www.brendangibb.co.za/post/webgl-music-experiment)
+<h3>⭐ Like something here? A star on <a href="https://github.com/bgibb95?tab=repositories">any of my repos</a> is always appreciated.</h3>
 
 ## 🛠️ What I usually prefer to build with
 
